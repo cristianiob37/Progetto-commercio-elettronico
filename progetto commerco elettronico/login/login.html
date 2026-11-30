@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login cliente per Biscotti</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="../style.css" type="text/css">
+    </head>
+    <body>
+        <section class="layout">
+            <div class="header">
+                <a class="linkHeader" href ="../index.php"><b>PAGINA PRINCIPALE</b></a>
+                <a class="linkHeader" href ="./registra.html"><b>REGISTRATI</b></a>
+                <a class="linkHeader" href ="./login.html"><b>LOGIN</b></a>
+                <a class="linkHeader" href ="../carrello/carrello.php"><b>CARRELLO</b></a>
+            </div>
+            <div class="main">
+                <h1>Login</h1>
+                <form method = "POST" action = "./login.php">
+                    <fieldset>
+                        <legend>Credenziali login cliente</legend>
+                        Username: <input type="text" name="username" required/><br>
+                        Password: <input type="password" name="password" required/><br>
+                        <input style="height:20px; width:20px;" type="radio" name="Amministratore"> Amministratore<br>
+                        <input type="submit" value="Submit"/>
+                    </fieldset>
+                </form>
+            </div>
+            <div class="footer">
+                <a class="linkHeader" href ="../index.php"><b>PAGINA PRINCIPALE</b></a>
+                <a class="linkHeader" href ="./registra.html"><b>REGISTRATI</b></a>
+                <a class="linkHeader" href ="./login.html"><b>LOGIN</b></a>
+                <a class="linkHeader" href ="../carrello/carrello.php"><b>CARRELLO</b></a>
+            </div>
+        </section>
+    </body>
+</html>

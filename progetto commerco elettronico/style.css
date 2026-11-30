@@ -1,0 +1,136 @@
+body {
+    background-color: #F2DC8D;
+    margin: 0%;
+    font-size: 40px;
+}
+
+.layout {
+    width: auto;
+    height: auto;
+
+    display: grid;
+    grid:
+        "header" auto
+        "main" 1fr
+        "footer" auto
+        / 1fr;
+    gap: 8px;
+}
+
+.header {
+    width: 100%;
+    height: 90px;
+    background: #4A2106;
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer {
+    width: 100%;
+    height: 90px;
+    background: #4A2106;
+    grid-area: footer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main {
+    grid-area: main;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.linkHeader {
+    color: white;
+    margin: auto;
+    font-size: 40px;
+}
+
+.linkHeader:hover {
+    color: #F2DC8D;
+}
+td .linkHeader:hover {
+    color: #000000;
+}
+
+td .linkHeader {
+    font-size: 20px;
+    color: #000000;
+}
+
+.immagine {
+    height: 200px;
+    width: auto;
+}
+
+.main form {
+    display: flex;
+    justify-content: space-between;
+}
+
+.descrizione {
+    width: 50%;
+    text-align:justify;
+}
+table {
+    width: 88%;
+    font-size: 25px;
+}
+
+#titoloPreLogin {
+    color: #FF0000;
+    font-weight: bold;
+    font-family: serif;
+    font-size: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+td {
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+}
+
+input {
+    font-size: 25px;
+    height: 30px;
+}
+
+#inserimentoCarrello {
+    font-size: 20px;
+}
+
+.carrello {
+    width: 90%;
+    margin-bottom: 50px;
+}
+
+.carrello td.immagine {
+    height: 200px;
+    width: auto;
+}
+
+.ordina {
+    color: black;
+    margin: auto;
+    text-decoration: none;
+    font-size: 40px;
+}
+.ordina:hover {
+    color: #FF0000;
+}
+
+.svuota {
+    color: black;
+    margin: auto;
+    margin-top: 35px;
+    text-decoration: none;
+    font-size: 40px;
+}
+.svuota:hover {
+    color: #FF0000;
+}
